@@ -1,0 +1,13 @@
+*.fdb
+*.gdb
+*.fbk
+build/
+dist/
+*.spec
+__pycache__/
+*.pyc
+.env
+config.ini
+credenciais.*
+.DS_Store
+Thumbs.db
